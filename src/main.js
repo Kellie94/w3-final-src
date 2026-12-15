@@ -1,6 +1,7 @@
 import "./style.css"
 import { gsapAnimations } from "./gsap.js"
 import '@fontsource/chicle';
+import "./contact.js"
 
 const interrupteurMode = document.querySelector(".theme-controller")
 
@@ -39,7 +40,5 @@ btnLecture.addEventListener("click", jouerMusique);
     };
 
     // À FAIRE: ENREGISTREMENT DE LA MUSIQUE D'UN ÉTAT À L'AUTRE
-
-
 
 gsapAnimations()

@@ -44,3 +44,39 @@ body {
   --depth: 0;
   --noise: 0;
 }*/
+
+/* ACCUEIL HERO PARALLAX */
+
+#hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+
+  .bande,
+  #titre {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 100%;
+    transform-origin: 50vw 50%;
+  }
+
+  .bande {
+    width: 400%;
+    background-repeat: repeat-x;
+    background-size: auto 100%;
+    background-position: left bottom;
+  }
+}
+
+/* JEU SVG MANETTE */
+
+svg {
+  overflow: visible;
+  width: 50vmin;
+  margin: 0 auto;
+}
+
+#catToDraw {
+  visibility: hidden;
+}

@@ -43,11 +43,45 @@
           <audio id="musique" src="./src/assets/audio/mildrelaxation-blooming-by-prabajithk-121042.mp3" loop></audio>
        </div>
     </div>
+    <section class="relative min-h-100 grid place-items-center">
+      <img src="./src/assets/images/Perdant 1.png" alt="Ruby Boo et son rat qui regardent avec émotion l'autel dédié de sa grand-maman composé un chapeau et des bougies" class="absolute inset-0 size-full object-cover blur-[2px]">
+      <div class="absolute inset-0 bg-black/50"></div>
+      <div class="relative grid text-start text-9xl text-shadow-lg/30">
+        <h1>Ruby Boo!</h1>
+      </div>
+    </section>
   </header>
-  <!-- MAIN -->
-  <main>
 
+  <!-- MAIN - formulaire -->
+  <main class="max-w-xl mx-auto text-center flex flex-col gap-5 p-10">
+    <h2 class="text-5xl">Questions? Posez-les!</h2>
+    <div class="bg-secondary/30 p-4 rounded-2xl">
+        <form id="formulaire-contact" class="flex flex-col gap-4 max-w-xl">
+
+        <label class="floating-label">
+          <span>Courriel</span>
+          <input type="email" name="courriel" placeholder="Courriel" class="input w-full" required>
+        </label>
+
+        <label class="floating-label">
+          <span>Sujet</span>
+          <input type="text" name="sujet" placeholder="Sujet" class="input w-full" required>
+        </label>
+
+        <label class="floating-label">
+          <span>Message</span>
+          <textarea name="message" placeholder="Message" class="textarea w-full" required></textarea>
+        </label>
+
+        <button type="submit" class="btn btn-primary">Envoyer</button>
+
+        <div id="retour-envoi" role="alert"></div>
+        <audio id="sonSucces" src="./src/assets/audio/freesound_gamestudio-get-item-394523.mp3"></audio>
+      </form>
+    </div>
   </main>
+
+  <!-- FOOTER -->
   <footer class="footer footer-horizontal footer-center bg-primary text-primary-content p-10">
     <aside>
       <svg
