@@ -9,13 +9,11 @@ const musique = document.querySelector("#musique")
 const btnLecture = document.querySelector(".btn-lecture");
 
 /* MODE LIGHT/DARK */
-// Au chargement, on vérifie le contenu du localStorage
-// et on coche le theme controller selon la condition
+
 if (localStorage.getItem('theme') === 'dark') {
   interrupteurMode.checked = true
 }
 
-// Au changement, on sauvegarde
 interrupteurMode.addEventListener("change", () => {
   if (interrupteurMode.checked) {
     localStorage.setItem('theme', 'dark')
@@ -39,6 +37,6 @@ btnLecture.addEventListener("click", jouerMusique);
         }
     };
 
-    // À FAIRE: ENREGISTREMENT DE LA MUSIQUE D'UN ÉTAT À L'AUTRE
+/* ANIMATIONS - PARALLAX, MANETTE, TEXTE */
 
 gsapAnimations()
