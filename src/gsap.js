@@ -46,7 +46,7 @@ const question = document.querySelector("#question")
     scrollTrigger: {
       trigger: "#manette",
       start: "center 66%",
-      end: "start 33%",
+      end: "top 33%",
       scrub: 1,
     },
   },
@@ -62,7 +62,7 @@ const question = document.querySelector("#question")
       opacity: 0,
       duration: 0.8,
       ease: "back.out(2)",
-      stagger: 0.05     // 👈 une lettre après l'autre
+      stagger: 0.05
     })
   }
 }
