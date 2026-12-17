@@ -48,7 +48,6 @@ const question = document.querySelector("#question")
       start: "center 66%",
       end: "start 33%",
       scrub: 1,
-      markers: true,
     },
   },
 );
