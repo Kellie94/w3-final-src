@@ -46,8 +46,9 @@ const question = document.querySelector("#question")
     scrollTrigger: {
       trigger: "#manette",
       start: "center 66%",
-      end: "center 33%",
+      end: "start 33%",
       scrub: 1,
+      markers: true,
     },
   },
 );
